@@ -1,0 +1,4 @@
+torch>=2.0
+onnx>=1.14
+onnxsim
+ultralytics
